@@ -66,6 +66,14 @@ I'm passionate about software architecture, solving complex technical problems, 
 ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
 ![Mockito](https://img.shields.io/badge/Mockito-78A641?style=for-the-badge)
 
+Additional Experience
+
+Flutter
+
+Ionic
+
+Mobile Application Development
+
 ## 📚 Currently Learning
 
 I'm currently expanding my knowledge in:
