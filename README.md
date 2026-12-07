@@ -68,11 +68,9 @@ I'm passionate about software architecture, solving complex technical problems, 
 
 Additional Experience
 
-Flutter
-
-Ionic
-
-Mobile Application Development
+- Flutter
+- Ionic
+- Mobile Application Development
 
 ## 📚 Currently Learning
 
